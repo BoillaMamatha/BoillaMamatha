@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on : Building simple web appilications & improving<br>my technical skills .<br>I'm looking to collabrate on :student projects and innovative software<br> ideas.<br>I'm looking for help with :learning advanced development skills and <br>preparing for placements.<br>I'm currently learning : full stack development,c++,and sql .<br>Ask me about :programming ,web development ,and data visualization.<br>Fun fact : I enjoy exploring new technologies and learning something <br>new everyday
+I'm currently working on : Building simple web appilications & improving<br>my technical skills .<br>I'm looking to collabrate on :student projects and innovative software<br> ideas.<br>I'm looking for help with :learning advanced development skills and <br>preparing for placements.<br>I'm currently learning :generative ai with python ,c and sql .<br>Ask me about :programming  ,and data visualization.<br>Fun fact : I enjoy exploring new technologies and learning something <br>new everyday
 
 
 ## 🌐 Socials:
